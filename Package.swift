@@ -14,8 +14,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AdMixerBinary",
-            url: "https://github.com/Nasmedia-Tech/iOS-SSP-SPM/releases/download/v1.6.0/AdMixer1.6.0.xcframework.zip",
-            checksum: "f5f602294608516c45bf83ce9548ee4e07d3ebe4c22afe99eedd04a006245b56"
+            url: "https://github.com/Nasmedia-Tech/iOS-SSP-SPM/releases/download/v1.6.1/AdMixer1.6.1.xcframework.zip",
+            checksum: "1c6c4caed65763f4b04cf1f36438a5c1da7bfdfdd71529f6341111467cf5ac9d"
         ),
         .target(
             name: "iOS_SSP_SPM",
